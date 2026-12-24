@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="Hohoih R">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas! 🎄</title>
+<meta name="description" content="A magical Christmas greeting you can personalize and share.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Mountains+of+Christmas:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="stars" id="stars" aria-hidden="true"></div>
+
+<button class="music" id="musicBtn" aria-pressed="false" aria-label="Play Christmas music">🔇 Play music</button>
+
+<div class="scene" aria-hidden="true">
+  <div class="moon"></div>
+  <svg class="hill h1" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0 210C200 90 380 90 560 180S900 240 1100 140 1360 110 1440 160V320H0Z"/></svg>
+  <svg class="hill h2" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0 240C240 160 420 220 640 200S1040 120 1240 190 1400 210 1440 190V320H0Z"/></svg>
+  <svg class="hill h3" id="pines" viewBox="0 0 1440 200" preserveAspectRatio="none"><rect y="190" width="1440" height="10"/></svg>
+</div>
+<div class="wire" id="wire" aria-hidden="true"></div>
+<div class="sleigh" id="sleigh" aria-hidden="true"><span>🦌🦌🛷</span></div>
+
+<main class="stage">
+  <div class="card" id="card">
+
+    <section class="page" aria-labelledby="pTitle">
+      <h2 id="pTitle">Merry Christmas</h2>
+      <div class="letter" aria-live="polite">
+        <p class="greet-text" id="greetText"></p>
+        <p class="sign">With love, Hohoih R</p>
+      </div>
+      <div class="row center">
+        <button class="btn ghost" id="copyBtn" type="button">📋 Copy</button>
+        <button class="btn ghost" id="shareBtn" type="button">📤 Share</button>
+        <button class="btn ghost" id="newBtn" type="button">✨ Another wish</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+      <div class="count" role="timer" aria-label="Countdown to Christmas">
+        <div><b id="cd-d">00</b><small>days</small></div>
+        <div><b id="cd-h">00</b><small>hours</small></div>
+        <div><b id="cd-m">00</b><small>min</small></div>
+        <div><b id="cd-s">00</b><small>sec</small></div>
+      </div>
+      <p class="note" id="cdNote"></p>
+      <div class="card-foot">
+        <p>Wishing Everyone a Merry Christmas!</p>
+        <p>Made With Love ❤️ by Hohoih R &copy; <span id="year"></span></p>
+        <button class="link" id="closeBtn" type="button">Close card</button>
+      </div>
+    </section>
+
+    <div class="cover" id="cover">
+      <div class="face front">
+        <span class="sheen"></span><div class="seal" aria-hidden="true">HR</div>
+        <svg class="tree" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1f7a46"/><stop offset="1" stop-color="#0b3d22"/>
+        </linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ffe9a0"/><stop offset="1" stop-color="#ffd35a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect x="130" y="340" width="40" height="50" rx="4" fill="#6b3b1d"/>
+      <polygon points="150,150 40,290 260,290" fill="url(#g)"/>
+      <polygon points="150,80 55,200 245,200" fill="url(#g)"/>
+      <polygon points="150,30 75,130 225,130" fill="url(#g)"/>
+      <polygon points="150,225 20,350 280,350" fill="url(#g)"/>
+      <g id="lights"></g>
+      <g id="baubles"></g>
+      <g class="star-top">
+        <circle cx="150" cy="26" r="26" fill="url(#glow)"/>
+        <polygon points="150,6 156,22 174,22 160,32 165,49 150,39 135,49 140,32 126,22 144,22" fill="#ffd35a"/>
+      </g>
+    </svg>
+        <h1 class="title" aria-label="Merry Christmas!"><span>Merry</span> <span>Christmas!</span></h1>
+        <p class="subtitle">May Your Christmas Be Filled With Love, Joy &amp; Happiness.</p>
+        <button class="btn" id="sendBtn" type="button">🎁 Open Your Card</button>
+        <p class="by">Created by Hohoih R</p>
+      </div>
+      <div class="face back">
+        <h2>A Wish for You</h2>
+        <p class="rot" id="rot" aria-live="off"></p>
+        <button class="giftbox" id="surpriseBtn" type="button" aria-label="Open the gift to reveal a special greeting"><span class="gb-stage"><i class="gb-glow"></i><i class="gb-body"></i><i class="gb-lid"></i></span><span class="gb-label">Open your gift</span></button>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
